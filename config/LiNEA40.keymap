@@ -66,11 +66,11 @@
     combos {
         compatible = "zmk,combos";
 
-　　　　　combo_studio_unlock {
-         timeout-ms = <70>;
-         key-positions = <5 9>;
-         bindings = <&studio_unlock>;
-     　　};
+        combo_studio_unlock {
+            timeout-ms = <70>;
+            key-positions = <5 9>;
+            bindings = <&studio_unlock>;
+        };
      
         ZenkakuHankaku {
             bindings = <&kp GRAVE>;
